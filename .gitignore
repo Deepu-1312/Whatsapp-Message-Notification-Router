@@ -1,0 +1,27 @@
+# Ignore python bytecode and cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore local virtualenvs
+venv/
+env/
+.venv/
+
+# Ignore test results and local archives
+code.zip
+transcript.txt
+submission_transcript.txt
+
+# Ignore scratch files
+explore.py
+inspect_media.py
+inspect_media_cache.py
+inspect_misclassified.py
+test_media_enrichment.py
+tune_router.py
+update_log.py
+check_env.py
+check_evidence_mapping.py
+build_code_zip.py
